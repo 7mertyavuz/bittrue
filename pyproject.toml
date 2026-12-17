@@ -13,3 +13,10 @@ dependencies = ["numpy>=1.23"]
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+
+[project.scripts]
+bittrue = "bittrue.cli:main"
+
+[tool.setuptools.data-files]
+"share/bittrue/include/bittrue" = ["cpp/include/bittrue/ap_shim.hpp", "cpp/include/bittrue/fixed_rsqrt.hpp"]
+"share/bittrue/tests" = ["cpp/tests/parity.cpp"]
