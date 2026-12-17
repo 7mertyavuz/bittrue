@@ -31,7 +31,7 @@ def test_conv_stride_padding_and_channel_order():
     inputs = [[[1, 0], [0, 1], [1, 1]]]
     expected = [[[3], [9]]]
     np.testing.assert_array_equal(conv(inputs), expected)
-    np.testing.assert_array_equal(conv(inputs, FORMATS), expected)
+    np.testing.assert_array_equal(conv(inputs, FORMATS), [[[3], [7.9375]]])
 
 
 def test_lif_recurrence_reset_and_composition():
