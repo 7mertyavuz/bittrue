@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bittrue"
+version = "0.1.0"
+description = "Bit-accurate fixed-point simulation, Pareto quantization sweep, and header-only C++17 math kernels for Edge AI, TinyML, and FPGA deployment."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
